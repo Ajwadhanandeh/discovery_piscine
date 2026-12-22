@@ -1,0 +1,94 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 0 16px 48px;
+  background: #faf8f3;
+  color: #1c1c1c;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+}
+
+.masthead {
+  max-width: 1100px;
+  margin: 0 auto 32px;
+  padding: 24px 0 12px;
+  border-bottom: 3px double #1c1c1c;
+  text-align: center;
+  font-size: 2.4rem;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+article {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 2.1rem;
+  line-height: 1.2;
+  margin: 0 0 20px;
+}
+
+p { font-size: 1.1rem; margin: 0 0 16px; }
+
+blockquote {
+  margin: 24px 0;
+  padding: 8px 20px;
+  border-left: 4px solid #0aa3a8;
+  font-style: italic;
+  color: #333;
+}
+
+.byline {
+  margin-top: 24px;
+  font-size: 0.9rem;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.label {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 2px 10px;
+  font-family: Arial, sans-serif;
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: #1c1c1c;
+  color: #faf8f3;
+}
+
+.label.satire { background: #c0392b; }
+
+.columns {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.columns article {
+  max-width: none;
+  margin: 0;
+}
+
+.columns article + article {
+  border-left: 1px solid #ccc;
+  padding-left: 40px;
+}
+
+@media (max-width: 800px) {
+  .columns { grid-template-columns: 1fr; }
+  .columns article + article {
+    border-left: none;
+    padding-left: 0;
+    border-top: 1px solid #ccc;
+    padding-top: 32px;
+  }
+}
