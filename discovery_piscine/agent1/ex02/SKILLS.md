@@ -54,6 +54,8 @@ Here is the candidate profile to summarize:
 Write the profile card following the format defined in your instructions.
 ```
 
+**Why the fields differ from my Chosen Format:** the committee kept labeled fields, but this card has its own required content (name and role, up to 3 skills, a one-sentence verdict), so I kept the same labeled-field principle and changed only the field names to match it.
+
 **Without the system prompt:** the AI would pick its own layout again, as in Test A of Exercise 00: markdown bold (`**...**`) that shows up as raw asterisks in `index.html`, nested bullets, a title line and extra sections like "Potential Fit", different on every run. The card would no longer match the `HTML_TEMPLATE` (one `<p>` per line), so the committee would get a messy card instead of NAME / ROLE / SKILLS / VERDICT.
 
 **Hint for Exercise 03:** I also tested this exact prompt on candidates 2 and 3. Candidate 3 (all fields `unknown`) came back as `NAME: unknown`, `ROLE: unknown`, three `- unknown` bullets and a vague verdict. The format survives, but the card is useless: the prompt needs an explicit rule for missing data.
